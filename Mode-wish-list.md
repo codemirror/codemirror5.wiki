@@ -38,6 +38,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
  * Dart mode
 
+ * DOT mode (GraphViz)
+
  * DokuWiki mode
 
  * Dust JS
