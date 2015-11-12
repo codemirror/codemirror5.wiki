@@ -3,9 +3,10 @@ Instead of opening issues for modes that you want, please write them down here.
 Note that the maintainer is *not* committing to adding any modes that he doesn't personally use, so there is no reason to expect any action to be taken on account of this list. If you really want a mode, you'll have to either write it yourself, or get it done on a free-lance basis (contact marijnh@gmail.com for that).
 
 ## Wish list
- * Backus–Naur Form Feature (This will add almost automatically any new program language)
 
- * Twig ([#3292](https://github.com/codemirror/CodeMirror/issues/3292))
+ * DIT ([#3638](https://github.com/codemirror/CodeMirror/issues/3638))
+
+ * Backus–Naur Form Feature (This will add almost automatically any new program language)
 
  * Regular expressions ([#3007](https://github.com/codemirror/CodeMirror/issues/3007))
 
