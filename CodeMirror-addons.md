@@ -80,6 +80,13 @@ The recipe provides the CodeMirror JavaScript text editor component to PmWiki, e
  - An enhanced page editing experience with pmwiki syntax highlighting, line numbers and line wrapping,
  - A generic syntax highlighting renderer for your source code excerpts. 
 
+### [My Custom Functions](https://wordpress.org/plugins/my-custom-functions/)
+An easy to use WordPress plugin that lets you easily and safely add your own functions, snippets or any custom codes for execution in WordPress environment directly out of your WordPress Dashboard without any need of an external editor.
+
+### [My Custom Styles](https://wordpress.org/plugins/my-custom-styles/)
+An easy to use WordPress plugin that gives you the ability to EASILY and SAFELY add your custom styles (CSS) to WordPress website's header.
+
+
 ## Interface
 
 ### [SimpleMDE](https://github.com/NextStepWebs/simplemde-markdown-editor)
