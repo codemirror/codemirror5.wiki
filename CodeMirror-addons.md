@@ -36,11 +36,7 @@ Transform a grammar-specification in `JSON` format into a CodeMirror syntax-high
 * Generated highlight modes can support **toggle comments** and **keyword autocompletion** functionality if defined in the grammar
 
 
-## Integration with other software
-
-### [QuatraTeX](https://tex.tetragy.com/node/1) 
-
-a web-based collaborative LaTeX editor/compiler featuring file uploads, group permissions, and diff.
+## Integration with other software 
 
 ### [CodeYourCloud](https://codeyourcloud.com/about)
 
