@@ -57,6 +57,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
     - +1 @lantrix
     - +1 @jonconley
     - +1 @npeep
+    - +1 @eyesis
 
 * Freemarker
 
