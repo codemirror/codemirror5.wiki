@@ -4,6 +4,8 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 ## Wish list
 
+ * Ada ([#3692](https://github.com/codemirror/CodeMirror/issues/3692))
+
  * DIT ([#3638](https://github.com/codemirror/CodeMirror/issues/3638))
 
  * Backus–Naur Form Feature (This will add almost automatically any new program language)
