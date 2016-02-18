@@ -77,3 +77,5 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 * QML (Qt Meta-Object Language) 
     - +1 @Ilyatk
+
+* Mako templates
