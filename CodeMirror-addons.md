@@ -86,6 +86,9 @@ An easy to use WordPress plugin that lets you easily and safely add your own fun
 ### [My Custom Styles](https://wordpress.org/plugins/my-custom-styles/)
 An easy to use WordPress plugin that gives you the ability to easily and safely add your custom styles (CSS) to WordPress website's header.
 
+### [jsCoq](https://github.com/ejgallego/jscoq)
+
+CodeMirror-based Coq interactive editor and IDE. The most interesting part for CM users is the way we link multiple instances to form a single Coq document.
 
 ## Interface
 
