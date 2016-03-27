@@ -52,7 +52,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
  * VHDL mode (Done in [#3372](https://github.com/codemirror/CodeMirror/pull/3372) by @Dominator008)
 
-* PowerShell (Originally from [powershell-cm-mode](https://github.com/VapidWorx/powershell-cm-mode), review in progress in [#3910](https://github.com/codemirror/CodeMirror/pull/3910))
+* PowerShell (Originally from [powershell-cm-mode](https://github.com/VapidWorx/powershell-cm-mode), review in progress in [#3911](https://github.com/codemirror/CodeMirror/pull/3911))
     - +1 @bielawb
     - +1 @cdhunt
     - +1 @neiljpeterson
