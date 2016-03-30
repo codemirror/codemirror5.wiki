@@ -95,6 +95,9 @@ An easy to use WordPress plugin that gives you the ability to easily and safely 
 
 CodeMirror-based Coq interactive editor and IDE. The most interesting part for CM users is the way we link multiple instances to form a single Coq document.
 
+###[Gerrit Code Review](https://www.gerritcodereview.com)
+Gerrit provides web based code review and repository management for the Git version control system. The code review UI makes heavy use of CodeMirror features.
+
 ## Interface
 
 ### [SimpleMDE](https://github.com/NextStepWebs/simplemde-markdown-editor)
