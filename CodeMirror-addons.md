@@ -1,7 +1,7 @@
 This is a list of useful CodeMirror-related code hosted in other places. Feel free to add your project, or a project you found that seems relevant.
 ## Pre-built Minified Version
 ### [CodeMirror-minified](https://github.com/Dominator008/CodeMirror-minified)
-A pre-built minified distribution of CodeMirror. [NPM module](https://www.npmjs.com/package/codemirror-minified) available.
+A pre-built minified distribution of CodeMirror. [NPM package](https://www.npmjs.com/package/codemirror-minified) available.
 ## Completion
 
 ### [CodeMirror-XQuery](https://github.com/angelozerr/CodeMirror-XQuery)
