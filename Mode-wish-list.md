@@ -69,6 +69,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 * Freemarker
 
 * Elixir
+    - +1 @net
 
 * Apache directives (.htaccess) 
 
