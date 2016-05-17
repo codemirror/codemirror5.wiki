@@ -98,6 +98,9 @@ CodeMirror-based Coq interactive editor and IDE. The most interesting part for C
 ###[Gerrit Code Review](https://www.gerritcodereview.com)
 Gerrit provides web based code review and repository management for the Git version control system. The code review UI makes heavy use of CodeMirror features.
 
+### [OctoEdit](https://github.com/DrewML/OctoEdit)
+OctoEdit is a Chrome Extension that enables syntax highlighting for Markdown/Code in GitHub comments. The editor of choice is CodeMirror.
+
 ## Interface
 
 ### [SimpleMDE](https://github.com/NextStepWebs/simplemde-markdown-editor)
