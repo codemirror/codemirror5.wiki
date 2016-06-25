@@ -101,6 +101,9 @@ Gerrit provides web based code review and repository management for the Git vers
 ### [OctoEdit](https://github.com/DrewML/OctoEdit)
 OctoEdit is a Chrome Extension that enables syntax highlighting for Markdown/Code in GitHub comments. The editor of choice is CodeMirror.
 
+### [Tetragy LaTeX](https://tex.tetragy.com)
+An interface to LaTeX that uses CodeMirror for stex syntax highlighting
+
 ## Interface
 
 ### [SimpleMDE](https://github.com/NextStepWebs/simplemde-markdown-editor)
