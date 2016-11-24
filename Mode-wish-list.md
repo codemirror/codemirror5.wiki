@@ -73,6 +73,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 * Elixir
     - +1 @net
     - +1 @ianwalter
+    - +1 @falood
 
 * Apache directives (.htaccess) 
 
