@@ -28,6 +28,10 @@ Allows to use the backslash key `\` to insert Unicode characters in TeX style.
 
 Convert XSD XML schema to the format understood by CodeMirror's [XML completer](http://codemirror.net/demo/xmlcomplete.html).
 
+### [Autosuggest addon](https://github.com/samdark/codemirror-autosuggest)
+
+Triggers autocompletion when certain character is typed.
+
 ## Highlighting / Extra Modes
 
 ### [codemirror-grammar](https://github.com/foo123/codemirror-grammar) 
@@ -111,6 +115,10 @@ Markdown editor using CodeMirror with toolbar buttons, autosave, spellcheck, pre
 ### [CodeMirror-ui](https://github.com/jagthedrummer/codemirror-ui)
 
 Adds a button bar above a CodeMirror instance.
+
+### [Buttons addon](https://github.com/samdark/codemirror-buttons)
+
+Adds a panel with buttons specified via config.
 
 ## Linting
 
