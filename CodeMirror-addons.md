@@ -45,6 +45,8 @@ Transform a grammar-specification in `JSON` format into a CodeMirror syntax-high
 * `Grammar.Syntax Model` can be specified using [`PEG`](https://en.wikipedia.org/wiki/Parsing_expression_grammar)-like notation or [`BNF`](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_Form)-like notation
 * Generated highlight modes can support **toggle comments** and **keyword autocompletion** functionality if defined in the grammar
 
+## Themes
+
 ### [codemirror one-dark theme](https://github.com/Aerobird98/codemirror-one-dark-theme) 
 
 atom's one-dark theme for codemirror.
