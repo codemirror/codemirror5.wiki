@@ -47,7 +47,7 @@ Transform a grammar-specification in `JSON` format into a CodeMirror syntax-high
 
 ## Themes
 
-### [codemirror one-dark theme](https://github.com/Aerobird98/codemirror-one-dark-theme) 
+### [codemirror-one-dark-theme](https://github.com/Aerobird98/codemirror-one-dark-theme) 
 
 atom's one-dark theme for codemirror.
 
