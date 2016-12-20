@@ -32,6 +32,12 @@ Convert XSD XML schema to the format understood by CodeMirror's [XML completer](
 
 Triggers autocompletion when certain character is typed.
 
+## External Modes 
+
+### [codemirror-mode-elixir](https://github.com/optick/codemirror-mode-elixir)
+
+A CodeMirror mode for the Elixir language
+
 ## Highlighting / Extra Modes
 
 ### [codemirror-grammar](https://github.com/foo123/codemirror-grammar) 
