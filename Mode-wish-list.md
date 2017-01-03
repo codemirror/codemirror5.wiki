@@ -19,6 +19,7 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
  * Twig mixed ([#3292](https://github.com/codemirror/CodeMirror/issues/3292))
 
  * Vimscript ([#2757](https://github.com/marijnh/CodeMirror/issues/2757))
+    - +1 from @selaselah
 
  * Hack ([#2756](https://github.com/marijnh/CodeMirror/issues/2756))
 
