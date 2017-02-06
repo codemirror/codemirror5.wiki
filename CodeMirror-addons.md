@@ -38,6 +38,10 @@ Triggers autocompletion when certain character is typed.
 
 A CodeMirror mode for the Elixir language
 
+### [codemirror-mode-dust](https://github.com/nodewrite/codemirror-mode-dust)
+
+A CodeMirror mode for dust templates
+
 ## Highlighting / Extra Modes
 
 ### [codemirror-grammar](https://github.com/foo123/codemirror-grammar) 
