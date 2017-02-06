@@ -1,6 +1,6 @@
 Instead of opening issues for modes that you want, please write them down here.
 
-Note that the maintainer is *not* committing to adding any modes that he doesn't personally use, so there is no reason to expect any action to be taken on account of this list. If you really want a mode, you'll have to either write it yourself, or get it done on a free-lance basis (contact marijnh@gmail.com for that).
+Note that the maintainer is *not* committing to implementing any modes that he doesn't personally use, so there is no reason to expect any action to be taken on account of this list. If you really want a mode, you'll have to either write it yourself, or get it done on a free-lance basis (contact marijnh@gmail.com for that).
 
 ## Wish list
 
@@ -50,10 +50,6 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
  * DokuWiki mode
 
- * Dust JS
-    - +1 @netic
-    - +1 @GlennGeenen
-
  * VHDL mode (Done in [#3372](https://github.com/codemirror/CodeMirror/pull/3372) by @Dominator008)
 
 * PowerShell (Originally from [powershell-cm-mode](https://github.com/VapidWorx/powershell-cm-mode), done in [#3911](https://github.com/codemirror/CodeMirror/pull/3911))
@@ -72,10 +68,6 @@ Note that the maintainer is *not* committing to adding any modes that he doesn't
 
 
 * Freemarker
-
-* Elixir
-    - +1 @net
-    - +1 @falood
 
 * Apache directives (.htaccess) 
 
