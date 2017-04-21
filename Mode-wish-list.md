@@ -84,3 +84,6 @@ Note that the maintainer is *not* committing to implementing any modes that he d
     - +1 @TheWebTech
 
 * Fountain (A screenplay formatting language. https://github.com/nyousefi/Fountain)
+
+* math.js (An extensive math library for JavaScript and Node.js https://github.com/josdejong/mathjs)
+    - +1 @jpatel3
