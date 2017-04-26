@@ -87,3 +87,5 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 
 * math.js (An extensive math library for JavaScript and Node.js https://github.com/josdejong/mathjs)
     - +1 @jpatel3
+
+* scilab (but it should be very close from matlab)
