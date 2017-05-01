@@ -89,3 +89,7 @@ Note that the maintainer is *not* committing to implementing any modes that he d
     - +1 @jpatel3
 
 * scilab (but it should be very close from matlab)
+
+* Assembly language (Intel syntax, current `gas` mode is AT&T syntax)
+
+* CIL (Common Intermediate Language, .NET)
