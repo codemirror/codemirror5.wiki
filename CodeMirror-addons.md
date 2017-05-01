@@ -145,6 +145,11 @@ Provide asm.js linting to CodeMirror.
 ### [codemirror-gherkin-linter](https://github.com/wimpheling/codemirror-gherkin-linter)
 
 Provide gherkin linting to CodeMirror.
+
+### [codemirror-addon-lint-fix](https://ashmind.github.io/codemirror-addon-lint-fix)
+
+Provides a quick-fix UI for the lint issues (UI/API, no actual fixes included).
+
 ## Misc
 
 ### [CodeMirror-themes](http://mkaminsky11.github.io/codemirror-themes/)
