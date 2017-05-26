@@ -93,3 +93,5 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 * Assembly language (Intel syntax, current `gas` mode is AT&T syntax)
 
 * CIL (Common Intermediate Language, .NET)
+
+* HCL (Hashicorp Configuration Language, Terraform)
