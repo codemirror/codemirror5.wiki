@@ -28,6 +28,10 @@ Allows to use the backslash key `\` to insert Unicode characters in TeX style.
 
 Convert XSD XML schema to the format understood by CodeMirror's [XML completer](http://codemirror.net/demo/xmlcomplete.html).
 
+### [codemirror-jaxb](https://github.com/PilarHu/codemirror-jaxb)
+
+Generate codemirror XML autocomplete json from JAXB annotated Java classes during runtime.
+
 ### [Autosuggest addon](https://github.com/samdark/codemirror-autosuggest)
 
 Triggers autocompletion when certain character is typed.
