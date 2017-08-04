@@ -68,6 +68,10 @@ atom's one-dark theme for codemirror.
 
 ## Integration with other software 
 
+### [Scripts n Styles](https://wordpress.org/support/plugin/scripts-n-styles)
+
+This plugin allows Admin users the ability to add custom CSS and JavaScript directly into individual Post, Pages or any other registered custom post types. Also adds CodeMirror to the file editors.
+
 ### [CodeYourCloud](https://codeyourcloud.com/about)
 
 An in-browser code editor for Google Drive. Uses CodeMirror for the editor itself.
