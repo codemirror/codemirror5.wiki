@@ -94,5 +94,8 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 
 * CIL (Common Intermediate Language, .NET)
 
-* HCL (Hashicorp Configuration Language, Terraform)
+* HCL (Hashicorp Configuration Language, Terraform) 
+
 * ActionScript (Adobe Flash, similar to javascript, a dialect of ECMAScript)
+
+* SML (Standard ML)
