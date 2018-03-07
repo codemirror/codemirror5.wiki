@@ -179,3 +179,7 @@ Convert Ace highlight rules to the CodeMirror format.
 ### [mrdoob approves](https://github.com/zz85/mrdoobapproves)
 
 Javascript code style checker/validator/formatter/editor/tool. Integrates a node-jscs and a merge plugin 
+
+## Dependent plugins
+
+### [jQuery CodeMirror plugin](https://github.com/philsweb/jquery-codemirror)
