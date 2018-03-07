@@ -68,6 +68,8 @@ atom's one-dark theme for codemirror.
 
 ## Integration with other software 
 
+### [jQuery CodeMirror plugin](https://github.com/philsweb/jquery-codemirror)
+
 ### [Scripts n Styles](https://wordpress.org/support/plugin/scripts-n-styles)
 
 This plugin allows Admin users the ability to add custom CSS and JavaScript directly into individual Post, Pages or any other registered custom post types. Also adds CodeMirror to the file editors.
@@ -179,7 +181,3 @@ Convert Ace highlight rules to the CodeMirror format.
 ### [mrdoob approves](https://github.com/zz85/mrdoobapproves)
 
 Javascript code style checker/validator/formatter/editor/tool. Integrates a node-jscs and a merge plugin 
-
-## Dependent plugins
-
-### [jQuery CodeMirror plugin](https://github.com/philsweb/jquery-codemirror)
