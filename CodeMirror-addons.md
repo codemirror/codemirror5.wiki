@@ -70,6 +70,8 @@ atom's one-dark theme for codemirror.
 
 ### [jQuery CodeMirror plugin](https://github.com/philsweb/jquery-codemirror)
 
+CodeMirror wrapper
+
 ### [Scripts n Styles](https://wordpress.org/support/plugin/scripts-n-styles)
 
 This plugin allows Admin users the ability to add custom CSS and JavaScript directly into individual Post, Pages or any other registered custom post types. Also adds CodeMirror to the file editors.
