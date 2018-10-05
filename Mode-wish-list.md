@@ -106,3 +106,5 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 * DAX
 
 * M Language
+
+* [SageMath](https://www.sagemath.org) (an extension of Python 2)
