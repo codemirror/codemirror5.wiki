@@ -108,3 +108,5 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 * M Language
 
 * [SageMath](https://www.sagemath.org) (an extension of Python 2)
+
+* GraphQL mode
