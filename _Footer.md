@@ -1,1 +1,0 @@
-- Solidity (An object-oriented, high-level language for implementing smart contracts, targeting the Ethereum Virtual Machine (EVM)).
