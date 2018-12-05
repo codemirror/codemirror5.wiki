@@ -110,3 +110,5 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 * [SageMath](https://www.sagemath.org) (an extension of Python 2)
 
 * GraphQL mode
+
+* [Solidity](https://solidity.readthedocs.io/en/v0.5.1/) (An object-oriented, high-level language for implementing smart contracts, targeting the Ethereum Virtual Machine (EVM)).
