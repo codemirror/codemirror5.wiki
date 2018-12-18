@@ -4,6 +4,8 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 
 ## Wish list
 
+ * AutoHotkey (ahk)
+
  * knitr
 
  * Ada ([#3692](https://github.com/codemirror/CodeMirror/issues/3692))
