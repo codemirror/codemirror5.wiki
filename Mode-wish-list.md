@@ -5,7 +5,7 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 ## Wish list
 
  * AutoHotkey (ahk)
- - +1 from @Azlinzi
+    - +1 from @Azlinzi
 
  * knitr
 
