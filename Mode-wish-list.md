@@ -108,8 +108,6 @@ Note that the maintainer is *not* committing to implementing any modes that he d
 
 * DAX
 
-* OZ
-
 * Binary
 
 * M Language
