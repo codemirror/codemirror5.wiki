@@ -92,6 +92,8 @@ Adds a button bar above a CodeMirror instance.
 Adds a panel with buttons specified via config.
 ### [cm-resize](https://github.com/Sphinxxxx/cm-resize)
 Adds a resize handle to your CodeMirror editor.
+### [minimap](https://github.com/alterfan/minimap)
+Add a minimap to your CodeMirror editor.
 ## Linting
 ### [asm.js-lint](https://github.com/brettz9/asm.js-lint)
 Provide asm.js linting to CodeMirror.
