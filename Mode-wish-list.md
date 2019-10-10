@@ -2,3 +2,5 @@
 - add gradle
 
 - Can you add the language **Prolog**?
+
+- Can we have LLVM syntax highlighting?
