@@ -4,3 +4,5 @@
 - Can you add the language **Prolog**?
 
 - Can we have LLVM syntax highlighting?
+
+- Can we have AppleScript syntax highlighting?
