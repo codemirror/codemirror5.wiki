@@ -8,3 +8,5 @@
 - Can we have AppleScript syntax highlighting?
 
 - Can we have HLSL syntax highlighting?
+
+- Can you please add Ansible?
