@@ -1,1 +1,0 @@
-Add Solidity `.sol` support.
