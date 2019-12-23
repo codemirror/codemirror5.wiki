@@ -1,0 +1,1 @@
+Syntax highlightfor vim language
