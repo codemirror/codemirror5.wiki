@@ -5,3 +5,4 @@
 * Syntax highlight for Wlanguage ([basic syntax](https://doc.windev.com/en-US/search2.awp?origin=browse&cat=syntaxe-wlangage,99), [full documentation](https://doc.windev.com/en-US/))
 * Syntax highlight for AppleScript, please
 * Syntax support for [HCL/Hashicorp Configuration Language](https://github.com/hashicorp/hcl/blob/hcl2/hclsyntax/spec.md)
+*Syntax support for **Prolog** please
