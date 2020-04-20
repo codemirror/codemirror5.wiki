@@ -1,1 +1,0 @@
-Syntax support for prolog please
