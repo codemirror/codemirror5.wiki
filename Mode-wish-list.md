@@ -6,4 +6,7 @@
 * Syntax highlight for AppleScript, please
 * Syntax support for [HCL/Hashicorp Configuration Language](https://github.com/hashicorp/hcl/blob/hcl2/hclsyntax/spec.md)
 * Syntax support for **Prolog**,please
-* Syntax support for Game Maker Language (https://docs2.yoyogames.com/source/_build/3_scripting/3_gml_overview/1_code.html)
+* Syntax support for Game Maker Language 2.3
+(https://docs2.yoyogames.com/source/_build/3_scripting/3_gml_overview/1_code.html)
+(https://tech-blog-assets.yoyogames.com/GMS2_3_GML/Multiple_Functions_Scripts.png)
+
